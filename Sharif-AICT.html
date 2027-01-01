@@ -5,305 +5,42 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- seo:start -->
 <link rel="canonical" href="https://farhadshariatmadari.github.io/Sharif-AICT">
-<title>National AI Platform · Sharif University AICT · Farhad Shariatmadari</title>
-<meta name="description" content="Case study: design lead, then advisor, on the National AI Platform at Sharif University of Technology's Advanced ICT Research Institute. One design system runs from the AI assistant to the infrastructure, APIs and models behind it.">
+<title>National AI Platform, Sharif University — design lead, then advisor · Farhad Shariatmadari</title>
+<meta name="description" content="Farhad Shariatmadari led the design of Sharif University’s National AI Platform for nine months and now advises it. One system covers the assistant, the servers and the APIs.">
 <meta property="og:type" content="article">
-<meta property="og:title" content="National AI Platform · Sharif University AICT · Farhad Shariatmadari">
-<meta property="og:description" content="One design system, from an AI assistant to the infrastructure, APIs and models behind it.">
+<meta property="og:title" content="National AI Platform, Sharif University — design lead, then advisor · Farhad Shariatmadari">
+<meta property="og:description" content="Farhad Shariatmadari led the design of Sharif University’s National AI Platform for nine months and now advises it. One system covers the assistant, the servers and the APIs.">
 <meta property="og:url" content="https://farhadshariatmadari.github.io/Sharif-AICT">
 <meta property="og:site_name" content="Farhad Shariatmadari">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <!-- seo:end -->
-<script src="./support.js"></script>
+<meta name="theme-color" content="#0f5f73">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="glass.css">
+<script>document.documentElement.classList.add('js')</script>
 <script src="./status.js"></script>
 </head>
-<body>
-<x-dc>
-<helmet>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="responsive.css">
-<style>
-  *, *::before, *::after { box-sizing: border-box; }
-  body { margin: 0; background: #f6f7f9; color: #14171c; font-family: 'IBM Plex Sans', sans-serif; -webkit-font-smoothing: antialiased; }
-  a { color: #2f5cf0; text-decoration: none; }
-  a:hover { color: #234ad1; }
-  ::selection { background: #2f5cf0; color: #fff; }
-  /* Hero: two windows in row 1 of one 12-column grid, so they overlap. The
-     assistant sits back and right. The studio comes forward on the left, its
-     top just under the assistant's prompt, so the welcome line and the prompt
-     stay in view. These live here rather than inline because the phone
-     layout has to move them.
-     The studio's margin-top is the prompt's depth: a % for the screenshot
-     (the prompt ends 44% down a 2000×1300 image, and a % margin resolves
-     against the studio's own width, so it is scaled by back ÷ front width)
-     plus px for the fixed-height window bar and some clearance. A % alone
-     drifts: the bar doesn't shrink, so under ~800px the studio rode up over
-     the prompt. */
-  .sh-stage { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); padding: clamp(29px, 4.16vw, 52px) clamp(22px, 3.2vw, 40px); }
-  .sh-back { grid-column: 5 / 13; grid-row: 1; min-width: 0; }
-  .sh-front { grid-column: 1 / 8; grid-row: 1; min-width: 0; position: relative;
-    margin-top: calc(32.7% + 32px + 18px); }   /* 44% × .65 × 8/7 · bar · clearance */
-  .sh-bar { display: flex; align-items: center; gap: 7px; padding: 10px 14px; border-bottom: 1px solid #eef0f3; background: #fafbfc; }
-  .sh-bar span { flex: none; width: 10px; height: 10px; border-radius: 50%; background: #e2e5ea; }
-  .sh-bar .sh-bar-t { width: auto; height: auto; border-radius: 0; background: none; margin-left: 8px; font-family: 'JetBrains Mono', monospace; font-size: 11px; line-height: 10px; color: #97a0ad; white-space: nowrap; }
-  @media (max-width: 560px) {
-    .sh-back { grid-column: 3 / 13; }
-    .sh-front { grid-column: 1 / 11; margin-top: calc(28.6% + 23px + 10px); }   /* 44% × .65 × 1 */
-    .sh-bar { gap: 5px; padding: 7px 10px; }
-    .sh-bar span { width: 7px; height: 7px; }
-    .sh-bar .sh-bar-t { margin-left: 5px; font-size: 9px; line-height: 7px; }
-  }
-  /* The handoff strip is 4.7:1. Below ~940px it would shrink past legible,
-     so it holds 880px and its frame scrolls sideways instead. */
-  .sh-strip { overflow-x: auto; }
-  .sh-strip img { min-width: 880px; }
-  .sh-swipe { display: none; }
-  @media (max-width: 940px) { .sh-swipe { display: inline; } }
-</style>
-<script src="./smooth-scroll.js"></script>
-<script src="./text-roll.js"></script>
+<body style="--c:#0f5f73;--i:#fff;--p:#e8f3f5;--pi:#06343f;--d:#06343f;--hue:#0b7289;--capb:#0f5f73;--capt:#fff;--dc:#8ee0d6;--dt:#06343f">
+<a class="skip" href="#main">Skip to content</a>
+<header class="s-head"><nav class="s-nav" aria-label="Main">
+  <a class="s-brand" href="./"><img src="assets/logo-mark.svg" alt="" width="22" height="30"><span>Farhad Shariatmadari</span></a>
+  <div class="s-links"><a href="Work">Work</a><a href="About">About</a><a href="How-I-Work">How I work</a><a class="s-cta" href="Contact">Contact</a></div>
+</nav></header>
+<main id="main">
+<section class="cs rev" data-nav="dark"><div class="wrap"><div class="cs-t"><p class="cs-id"><b>National AI Platform</b>Led its design for nine months, now advising</p><h1>Ask it a question, or run your own AI on it.</h1><p class="lead">An open platform from Sharif University’s ICT research institute. One side is <b class="k">an assistant anyone can talk to</b>. The other is the servers and APIs teams build on.</p><p class="cs-fig"><b>9 months</b><span>leading its design, part-time. Its teams carry it on now, and I advise.</span></p></div><div class="cs-pic"><div class="win " style="right:6%;top:15%;width:138%"><div class="bar"><i></i><i></i><i></i><span>Assistant</span></div><img src="assets/sharif-assistant-home.webp" width="2000" height="1300" alt="The assistant’s first screen"></div><div class="win " style="right:-8%;top:56%;width:124%;--n:2"><div class="bar"><i></i><i></i><i></i><span>Servers</span></div><img src="assets/sharif-infrastructure.webp" width="2000" height="1000" alt="Servers, clusters, storage and databases"></div></div></div></section><section class="sum g-w" data-nav="light"><div class="wrap"><div><p class="say" data-in>I built one design system for every panel, and set the direction <b class="k">until the teams could carry on from it alone</b>.</p><p class="say" data-in>Then I moved to advising them.</p></div><dl><div><dt>My role</dt><dd>Lead Product Designer, then design consultant, contract</dd></div><div><dt>When</dt><dd>February 2025 to today</dd></div><div><dt>For</dt><dd>Advanced ICT Research Institute, Sharif University of Technology</dd></div></dl></div></section><section class="sec g-p" id="same" data-nav="light"><div class="wrap"><div class="top2"><h2 data-lines>Very different tools, <span class="cap">one place</span></h2><p class="lead">Someone asking a question and an engineer starting a server use <b class="k">the same sidebar, the same cards and the same help button</b>.</p></div><div class="st"><fieldset class="st-l"><legend class="sr">Choose a tool</legend><label><input type="radio" name="s4" value="0" checked><b>Ask the assistant</b><span class="tx"><span><i>Type, talk, or start from a ready-made app.</i></span></span></label><label><input type="radio" name="s4" value="1"><b>Start a server</b><span class="tx"><span><i>Machines, clusters, databases and storage. Each card has <b class="k">one thing to create and one to manage</b>.</i></span></span></label><label><input type="radio" name="s4" value="2"><b>Get a key</b><span class="tx"><span><i>Every key has a name, a limit and an on-off switch. A new one says <b class="k">“2 minutes ago”</b>, not a date and time.</i></span></span></label><label><input type="radio" name="s4" value="3"><b>Read the manual</b><span class="tx"><span><i>Persian runs right to left, <b class="k">code runs left to right</b>, and both sit on one page.</i></span></span></label></fieldset><div class="st-v"><div data-k="0" class="on win"><div class="bar"><i></i><i></i><i></i><span>Assistant</span></div><div class="view" style="--op:right top;--ar:2000/1300"><img src="assets/sharif-assistant-home.webp" width="2000" height="1300" alt="The assistant’s first screen" loading="lazy"></div></div><div data-k="1" class="win"><div class="bar"><i></i><i></i><i></i><span>Servers</span></div><div class="view" style="--op:right top;--ar:2000/1300"><img src="assets/sharif-infrastructure.webp" width="2000" height="1000" alt="Servers, clusters, storage and databases" loading="lazy"></div></div><div data-k="2" class="win"><div class="bar"><i></i><i></i><i></i><span>API keys</span></div><div class="view" style="--op:right top;--ar:2000/1300"><img src="assets/sharif-api-keys.webp" width="2000" height="1350" alt="A list of API keys" loading="lazy"></div></div><div data-k="3" class="win"><div class="bar"><i></i><i></i><i></i><span>API reference</span></div><div class="view" style="--op:right top;--ar:2000/1300"><img src="assets/sharif-api-reference.webp" width="2000" height="1364" alt="The public API reference" loading="lazy"></div></div></div></div></div></section><section class="sec g-d" id="orgs" data-nav="dark"><div class="wrap"><div class="og" id="og"><div><h2 data-lines>Which one are you <span class="cap">with?</span></h2><p class="lead" style="margin-top:22px">Accounts belong to organisations, and a person can be in any of these at once. <b class="k">One screen has to hold them all.</b> Switch them on and off.</p><fieldset class="og-l"><legend class="sr">Where this person stands</legend><label><input type="checkbox" value="in" checked>Already a member</label><label><input type="checkbox" value="inv">Invited to one</label><label><input type="checkbox" value="made" checked>Made one, waiting for approval</label><label><input type="checkbox" value="ask">Asked to join one</label></fieldset></div><div><div class="og-c"><h3>Choose your organisation</h3><div class="og-r " data-o="inv"><div><p><b>City hospital</b><span class="ems"><em>Accept</em><em>Decline</em></span></p></div></div><div class="og-r " data-o="in"><div><p><b>My company</b><span>Go in →</span></p></div></div><div class="og-r " data-o="in"><div><p><b>My university</b><span>Go in →</span></p></div></div><div class="og-add">+ Add an organisation</div><div class="og-r wait" data-o="made"><div><p><b>My new team</b><span>Under review</span></p></div></div><div class="og-r wait" data-o="ask"><div><p><b>A research lab</b><span>Request sent</span></p></div></div></div><p class="note">Rebuilt in English for this page, with made-up names.</p></div></div></div></section><section class="sec qt g-w" data-nav="light" aria-label="What a colleague says"><div class="wrap"><img src="assets/testimonial-soheil-tehranipour.jpg" width="168" height="168" alt="" loading="lazy"><figure><blockquote>“Farhad has a rare combination of strong design skills, product thinking, and technical understanding. He doesn’t just make things look good — <mark class="hl">he asks the right questions, challenges assumptions,</mark> and keeps the user experience at the center of every decision.”</blockquote><figcaption><b>Soheil Tehranipour</b><span>LLM Technical Lead, National AI Platform</span></figcaption></figure></div></section><section class="sec g-p" id="handoff" data-nav="light"><div class="wrap"><div class="top2"><h2 data-lines>What the engineers <span class="cap">actually got</span></h2><p class="lead">The sign-up file: one part for each step, every state drawn, <b class="k">the rule written under it</b>. Pull it sideways.</p></div></div><div class="strip" tabindex="0" role="region" aria-label="The sign-up file for engineers"><img src="assets/sharif-handoff-signup.webp" width="1988" height="427" alt="The sign-up flow, step by step, with notes" style="height:clamp(300px,34vw,520px);width:auto;max-width:none;border-radius:18px" loading="lazy"></div></section><section class="ask g-w" data-nav="light"><div class="wrap"><h2 data-lines>Is your product <b class="k">hard to hand over?</b></h2><a class="btn btn-ink" href="./#team">Talk about your team <i aria-hidden="true">→</i></a></div></section><a class="next" href="Trio" data-nav="light" style="--nc:#d6dfff;--ni:#0e1a3d"><div class="wrap"><div><p class="lead">Next</p><h2>Trio <i aria-hidden="true">→</i></h2><p class="lead">Device management for companies, and the team that designs it.</p></div><div class="win " style=""><div class="bar"><i></i><i></i><i></i><span></span></div><img src="assets/trio-devices.png" width="2320" height="1311" alt="" loading="lazy"></div></div></a>
+<nav class="toc" aria-label="Parts of this case"><a href="#same">One place</a><a href="#orgs">Organisations</a><a href="#handoff">Handoff</a></nav>
+</main>
+<footer class="s-foot"><div class="wrap">
+  <span>© 2027 Farhad Shariatmadari · <bdi lang="fa" style="font-family:system-ui,sans-serif;white-space:nowrap">فرهاد شریعتمداری</bdi> · Tehran, working worldwide</span>
+  <ul><li><a href="Work">Work</a></li><li><a href="About">About</a></li><li><a href="How-I-Work">How I work</a></li><li><a href="Contact">Contact</a></li><li><a href="tel:+989006665599" dir="ltr">+98 900 666 55 99</a></li><li><a href="https://www.linkedin.com/in/farhadshariatmadari/">LinkedIn</a></li></ul>
+</div></footer>
 <script src="./vendor/gsap/gsap.min.js"></script>
 <script src="./vendor/gsap/ScrollTrigger.min.js"></script>
 <script src="./vendor/gsap/SplitText.min.js"></script>
-<script src="./motion.js"></script>
-</helmet>
-
-<div style="max-width: 1240px; margin: 0 auto;">
-
-<!-- ============ NAV ============ -->
-<header style="position: sticky; top: 0; z-index: 50; background: rgba(246,247,249,.85); backdrop-filter: blur(12px); border-bottom: 1px solid #e2e5ea;">
-  <nav class="r-nav" style="display: flex; align-items: center; justify-content: space-between; padding: 18px clamp(22px, 3.2vw, 40px);">
-    <a class="r-brand" href="./" style="display: flex; align-items: center; gap: 11px; color: #14171c;">
-      <img src="assets/logo-mark.svg" alt="" width="19" height="26" style="display: block; flex: none;">
-      <span class="r-brand-txt" style="display: flex; align-items: baseline; gap: 10px;">
-        <span class="r-brand-name" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 17px; letter-spacing: -0.01em;">Farhad Shariatmadari</span>
-        <span class="r-brand-tag" style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #97a0ad;">/ design</span>
-      </span>
-    </a>
-    <div class="r-navlinks" style="display: flex; align-items: center; gap: clamp(18px, 2.56vw, 32px); font-family: 'JetBrains Mono', monospace; font-size: 13px;">
-      <a href="Work" style="color: #3a414d;" style-hover="color:#14171c;">Work</a>
-      <a href="About" style="color: #3a414d;" style-hover="color:#14171c;">About</a>
-      <a href="How-I-Work" style="color: #3a414d;" style-hover="color:#14171c;">How I work</a>
-      <a href="Contact" style="background: #14171c; color: #fff; padding: 9px 16px; border-radius: 4px;" style-hover="background:#2f5cf0; color:#fff;">Contact</a>
-    </div>
-  </nav>
-</header>
-
-<!-- ============ HERO ============ -->
-<section style="padding: clamp(31px, 4.48vw, 56px) clamp(22px, 3.2vw, 40px) clamp(40px, 5.76vw, 72px); background-image: linear-gradient(#eceef2 1px, transparent 1px), linear-gradient(90deg, #eceef2 1px, transparent 1px); background-size: 64px 64px; background-position: -1px -1px;">
-  <a href="Work" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #5a6270; display: inline-block; margin-bottom: 40px;" style-hover="color:#14171c;">← All work</a>
-  <div style="display: flex; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #5a6270; margin-bottom: 24px; flex-wrap: wrap;">
-    <span style="border: 1px solid #d7dbe1; background:#fff; padding: 5px 11px; border-radius: 100px;">AI infrastructure</span>
-    <span style="border: 1px solid #d7dbe1; background:#fff; padding: 5px 11px; border-radius: 100px;">Design system</span>
-    <span style="border: 1px solid #d7dbe1; background:#fff; padding: 5px 11px; border-radius: 100px;">Design consulting</span>
-  </div>
-  <h1 style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(38px, 5.6vw, 68px); line-height: 0.98; letter-spacing: -0.03em; margin: 0 0 24px; max-width: 18ch; text-wrap: balance;">National AI Platform</h1>
-  <p style="font-size: clamp(18px, 2vw, 24px); line-height: 1.4; color: #3a414d; max-width: 46ch; margin: 0;">An open-source AI platform from Sharif University's Advanced ICT Research Institute. On one side, an AI assistant. On the other, the compute, models and APIs that organisations build on. One design system covers both.</p>
-  <div style="display: inline-flex; align-items: center; gap: 9px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #5a6270; margin-top: 28px; border: 1px solid #d7dbe1; background: #fff; padding: 7px 13px; border-radius: 100px;"><span style="width:7px;height:7px;border-radius:50%;background:#2f5cf0;"></span>Led design part-time for nine months · now advising</div>
-</section>
-
-<!-- ============ HERO IMAGE ============ -->
-<section style="padding: 0 clamp(22px, 3.2vw, 40px);">
-  <div style="border: 1px solid #e2e5ea; border-radius: 16px; overflow: hidden; background: #ebedf1; background-image: linear-gradient(#e2e5eb 1px, transparent 1px), linear-gradient(90deg, #e2e5eb 1px, transparent 1px); background-size: 40px 40px; background-position: -1px -1px;">
-    <div class="sh-stage">
-      <!-- data-speed: the assistant sinks a little and the studio lifts over
-           it, so the studio reads as the nearer one. They rest at the default
-           (stage centred in the viewport), not at entry. With entry they only
-           ever converge, and the studio covered the assistant's prompt from
-           300px of scroll, before the stage had even reached the middle of
-           the screen. At the default they sit a little apart on arrival, are
-           exact when centred, and close up only as the stage leaves. Swept at
-           880-1920: on arrival the back keeps >= 27px under the stage top and
-           the studio >= 13px above the caption bar, so neither one is clipped.
-           smooth-scroll.js stops parallax under 861px.
-           The parallax sits on wrappers because the figures inside have their
-           own GSAP fade-up, and the two must never share an element.
-           .sh-front is position: relative so it always paints over the back
-           window, even mid-reveal, when GSAP's transform lifts the back
-           figure into the positioned layer.
-           Both reveals start once the window's top is on screen ("top
-           bottom"), not at motion.js's default of 88%. A window whose top
-           lands in the last 12% of the viewport (the studio at 1440×900 in an
-           earlier layout, the assistant at 1280×720) otherwise sits invisible,
-           half in view, until the visitor scrolls. The studio's delay lands it
-           just after the assistant. -->
-      <div class="sh-back" data-speed="0.04">
-      <figure data-gsap="fade-up" data-gsap-start="top bottom" style="margin: 0; border-radius: 10px; overflow: hidden; border: 1px solid #d7dbe1; box-shadow: 0 24px 60px rgba(20,23,28,.14); background: #fff;">
-        <div class="sh-bar"><span></span><span></span><span></span><span class="sh-bar-t">assistant</span></div>
-        <img src="assets/sharif-assistant-home.webp" alt="The platform's assistant home, in Persian: a welcome line, a prompt with voice and image input, ready-made AI apps to start from, and chat history in the sidebar" width="2000" height="1300" style="display: block; width: 100%; height: auto;">
-      </figure>
-      </div>
-      <div class="sh-front" data-speed="-0.06">
-      <figure data-gsap="fade-up" data-gsap-start="top bottom" data-gsap-delay="150" style="margin: 0; border-radius: 10px; overflow: hidden; border: 1px solid #d7dbe1; box-shadow: 0 28px 70px rgba(20,23,28,.22); background: #fff;">
-        <div class="sh-bar"><span></span><span></span><span></span><span class="sh-bar-t">studio · infrastructure</span></div>
-        <img src="assets/sharif-infrastructure.webp" alt="The platform's studio, infrastructure resources: Kubernetes clusters, virtual machines, storage and managed databases, each with create and manage actions, and network settings marked as coming soon" width="2000" height="1000" style="display: block; width: 100%; height: auto;">
-      </figure>
-      </div>
-    </div>
-    <!-- position: relative keeps this bar painted over the windows' shadows.
-         The data-speed wrappers above carry a translate, which lifts them into
-         the positioned paint layer, above any plain sibling that follows. -->
-    <div style="position: relative; border-top: 1px solid #e2e5eb; padding: 14px 24px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #7a8493; background: rgba(255,255,255,.5);">
-      <span>[ national ai platform · assistant &amp; studio ]</span>
-      <span>persian · right to left · desktop web</span>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CONTEXT & ROLE ============ -->
-<section style="padding: clamp(44px, 6.4vw, 80px) clamp(22px, 3.2vw, 40px) clamp(22px, 3.2vw, 40px);">
-  <div class="r-side" style="display: grid; grid-template-columns: 200px 1fr; gap: clamp(26px, 3.84vw, 48px);">
-    <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #97a0ad;">// context &amp; role</div>
-    <div>
-      <p style="font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: clamp(20px, 2.4vw, 28px); line-height: 1.4; letter-spacing: -0.015em; margin: 0 0 40px; color: #14171c; max-width: 38ch;">Two kinds of user on one platform: people who want an answer from an AI assistant, and teams who build their own AI services on its compute, models and APIs.</p>
-      <p style="font-size: 16px; line-height: 1.7; color: #3a414d; max-width: 62ch; margin: 0 0 28px;">I led the platform's design part-time, for nine months. I built one design system across every admin panel and set the product's direction until its teams could carry it on with the system alone. Once the heavy design work was done, I moved to an advisory role, and I still own design there.</p>
-      <div data-gsap="fade-up" data-gsap-stagger="90" class="r-g4" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;">
-        <div style="border: 1px solid #e2e5ea; border-radius: 8px; background: #fff; padding: 18px 16px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight: 600; font-size: 15px;">Assistant</div><div style="font-size: 12px; color: #97a0ad; margin-top: 4px;">Chat, voice, ready-made apps</div></div>
-        <div style="border: 1px solid #e2e5ea; border-radius: 8px; background: #fff; padding: 18px 16px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight: 600; font-size: 15px;">Infrastructure</div><div style="font-size: 12px; color: #97a0ad; margin-top: 4px;">VMs, Kubernetes, databases, storage</div></div>
-        <div style="border: 1px solid #e2e5ea; border-radius: 8px; background: #fff; padding: 18px 16px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight: 600; font-size: 15px;">APIs</div><div style="font-size: 12px; color: #97a0ad; margin-top: 4px;">Keys, testing, SDKs, docs</div></div>
-        <div style="border: 1px solid #e2e5ea; border-radius: 8px; background: #fff; padding: 18px 16px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight: 600; font-size: 15px;">Marketplace</div><div style="font-size: 12px; color: #97a0ad; margin-top: 4px;">Ready-made models, datasets</div></div>
-      </div>
-      <div data-gsap="fade-up" data-gsap-stagger="70" class="r-strip r-c3" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border: 1px solid #e2e5ea; border-radius: 8px; background: #fff; overflow: hidden; margin-top: 24px;">
-        <div style="padding: 20px 22px; border-right: 1px solid #eef0f3;">
-          <div style="font-family:'JetBrains Mono',monospace; font-size: 11px; color: #97a0ad; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px;">Institute</div>
-          <div style="font-size: 14px; line-height: 1.5;">Advanced ICT Research Institute, Sharif University of Technology</div>
-        </div>
-        <div style="padding: 20px 22px; border-right: 1px solid #eef0f3;">
-          <div style="font-family:'JetBrains Mono',monospace; font-size: 11px; color: #97a0ad; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px;">Role</div>
-          <div style="font-size: 14px; line-height: 1.5;">Lead Product Designer &amp; Design Consultant (contract)</div>
-        </div>
-        <div style="padding: 20px 22px;">
-          <div style="font-family:'JetBrains Mono',monospace; font-size: 11px; color: #97a0ad; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px;">Period</div>
-          <div style="font-size: 14px; line-height: 1.5;">Feb 2025 – present</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ KEY WORK ============ -->
-<section style="padding: clamp(31px, 4.48vw, 56px) clamp(22px, 3.2vw, 40px);">
-  <div style="border-top: 1px solid #e2e5ea; padding-top: clamp(26px, 3.84vw, 48px);">
-    <div class="r-side" style="display: grid; grid-template-columns: 200px 1fr; gap: clamp(26px, 3.84vw, 48px); margin-bottom: 36px;">
-      <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #97a0ad;">// key work</div>
-      <div>
-        <h2 data-gsap="split-words" style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(24px, 3vw, 36px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 24px; max-width: 26ch;">One system, from a chat box to a Kubernetes cluster.</h2>
-        <p style="font-size: 16px; line-height: 1.7; color: #3a414d; max-width: 62ch; margin: 0;">Every screen here is built from the same parts: one sidebar with search at the top and the account switcher at the foot, one card, one pair of filled and outlined buttons, and the help button in the same corner. A person asking the assistant a question and an engineer creating a cluster are in the same product.</p>
-      </div>
-    </div>
-
-    <!-- Block A · for the teams building on it: docs, keys, help -->
-    <div class="r-side" style="display: grid; grid-template-columns: 200px 1fr; gap: clamp(26px, 3.84vw, 48px); margin-bottom: 28px;">
-      <div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #97a0ad;">→ building on it</div>
-      <p style="font-size: 16px; line-height: 1.7; color: #3a414d; max-width: 62ch; margin: 0;">Teams that build on the platform find everything in one section: keys, a place to test calls, SDKs and the docs. The public API reference keeps its Persian prose right to left but runs code, keys and parameters left to right. The request schema sits in the middle and copyable samples beside it.</p>
-    </div>
-    <figure data-gsap="fade-up" style="margin: 0; border: 1px solid #e2e5ea; border-radius: 10px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(20,23,28,.08);">
-      <img src="assets/sharif-api-reference.webp" alt="The platform's public API reference: endpoints tagged GET, POST, PUT and DEL in the sidebar, the authentication page with its parameters and request body schema, and code samples with copy buttons" width="2000" height="1364" style="display: block; width: 100%; height: auto;">
-      <figcaption style="padding: 16px 20px; border-top: 1px solid #eef0f3;"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #97a0ad; margin-bottom: 5px;">api reference</span><span style="font-size: 13px; line-height: 1.5; color: #5a6270;">Endpoints tagged by method on the right, parameters and the request schema in the middle, the header and code samples on the left.</span></figcaption>
-    </figure>
-    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; align-items: stretch; margin-top: 20px;">
-      <figure data-gsap="fade-up" style="flex: 1 1 520px; min-width: 0; margin: 0; border: 1px solid #e2e5ea; border-radius: 10px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(20,23,28,.08);">
-        <img src="assets/sharif-api-keys.webp" alt="API key management: a table of named keys with their usage limit, the truncated key, when each was created, an on/off toggle and an active or inactive status, with pagination below" width="2000" height="1350" style="display: block; width: 100%; height: auto;">
-        <figcaption style="padding: 16px 20px; border-top: 1px solid #eef0f3;"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #97a0ad; margin-bottom: 5px;">api keys</span><span style="font-size: 13px; line-height: 1.5; color: #5a6270;">Each key named, with its usage limit and a toggle beside its status. A new key reads "2 minutes ago" rather than a timestamp.</span></figcaption>
-      </figure>
-      <figure data-gsap="fade-up" style="flex: 0 1 380px; min-width: 0; margin: 0; display: flex; flex-direction: column; border: 1px solid #e2e5ea; border-radius: 10px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(20,23,28,.08);">
-        <div style="flex: 1 1 auto; min-height: 300px; padding: clamp(16px, 2.24vw, 28px) 20px; display: flex; align-items: center; justify-content: center; background: #ebedf1; background-image: linear-gradient(#e2e5eb 1px, transparent 1px), linear-gradient(90deg, #e2e5eb 1px, transparent 1px); background-size: 40px 40px; background-position: -1px -1px;">
-          <img src="assets/sharif-support-panel.webp" alt="The help panel: video tutorials on getting started and on using APIs and keys, a link to the API docs, and a button to open a support ticket" width="725" height="573" style="display: block; min-width: 0; width: 100%; height: auto; border-radius: 1.5% / 1.9%; box-shadow: 0 24px 60px rgba(20,23,28,.22);">
-        </div>
-        <figcaption style="padding: 16px 20px; border-top: 1px solid #eef0f3;"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #97a0ad; margin-bottom: 5px;">help</span><span style="font-size: 13px; line-height: 1.5; color: #5a6270;">The help button opens short video tutorials and the API docs, and a support ticket when those don't answer it.</span></figcaption>
-      </figure>
-    </div>
-
-    <!-- Block B · sign-up by organisation, and the handoff file behind it -->
-    <div class="r-side" style="border-top: 1px solid #eef0f3; margin-top: 56px; padding-top: clamp(26px, 3.84vw, 48px); display: grid; grid-template-columns: 200px 1fr; gap: clamp(26px, 3.84vw, 48px); margin-bottom: 28px;">
-      <div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #97a0ad;">→ organisations first</div>
-      <p style="font-size: 16px; line-height: 1.7; color: #3a414d; max-width: 62ch; margin: 0;">Accounts belong to organisations, so sign-up ends on one question: which one are you with? By then a person may already be a member somewhere, hold an invitation, have asked to join one, or have created one that an admin hasn't approved yet. The picker shows all of it in one list. Adding an organisation means creating one or asking to join an existing one, and either way it waits for an admin.</p>
-    </div>
-    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; align-items: stretch;">
-      <figure data-gsap="fade-up" style="flex: 0 1 400px; min-width: 0; margin: 0; border: 1px solid #e2e5ea; border-radius: 10px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(20,23,28,.08);">
-        <img src="assets/sharif-org-picker.webp" alt="Choosing an organisation after sign-up: two organisations to enter, a button to add a new one, and below it an organisation still under review, with a note that access follows an admin's approval" width="722" height="854" style="display: block; width: 100%; height: auto;">
-        <figcaption style="padding: 16px 20px; border-top: 1px solid #eef0f3;"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #97a0ad; margin-bottom: 5px;">choose an organisation</span><span style="font-size: 13px; line-height: 1.5; color: #5a6270;">Anything still waiting sits under the add button, marked "under review", with a line on what happens next.</span></figcaption>
-      </figure>
-      <div data-gsap="fade-up" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; border: 1px solid #e2e5ea; border-radius: 10px; overflow: hidden; background: #fff;">
-        <div style="padding: 18px clamp(16px, 2.24vw, 28px); border-bottom: 1px solid #eef0f3; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #97a0ad;">four states, one screen</div>
-        <div class="r-num" style="flex: 1 1 auto; display: grid; grid-template-columns: 60px 1fr; align-items: center; gap: 20px; padding: 22px clamp(16px, 2.24vw, 28px); border-bottom: 1px solid #eef0f3;">
-          <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; color: #cdd3db;">01</span>
-          <div><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size: 16px; margin-bottom: 4px;">Already a member</div><p style="font-size: 14px; line-height: 1.6; color: #5a6270; margin: 0;">Each organisation is one row: pick it and go in.</p></div>
-        </div>
-        <div class="r-num" style="flex: 1 1 auto; display: grid; grid-template-columns: 60px 1fr; align-items: center; gap: 20px; padding: 22px clamp(16px, 2.24vw, 28px); border-bottom: 1px solid #eef0f3;">
-          <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; color: #cdd3db;">02</span>
-          <div><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size: 16px; margin-bottom: 4px;">Created one, waiting for approval</div><p style="font-size: 14px; line-height: 1.6; color: #5a6270; margin: 0;">It goes under the add button, so it never sits among the ones you can enter.</p></div>
-        </div>
-        <div class="r-num" style="flex: 1 1 auto; display: grid; grid-template-columns: 60px 1fr; align-items: center; gap: 20px; padding: 22px clamp(16px, 2.24vw, 28px); border-bottom: 1px solid #eef0f3;">
-          <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; color: #cdd3db;">03</span>
-          <div><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size: 16px; margin-bottom: 4px;">Asked to join one, waiting for approval</div><p style="font-size: 14px; line-height: 1.6; color: #5a6270; margin: 0;">Listed under the add button too, marked as a request.</p></div>
-        </div>
-        <div class="r-num" style="flex: 1 1 auto; display: grid; grid-template-columns: 60px 1fr; align-items: center; gap: 20px; padding: 22px clamp(16px, 2.24vw, 28px);">
-          <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; color: #cdd3db;">04</span>
-          <div><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size: 16px; margin-bottom: 4px;">Holding an invitation</div><p style="font-size: 14px; line-height: 1.6; color: #5a6270; margin: 0;">It leads the list, with accept and decline on the row itself.</p></div>
-        </div>
-      </div>
-    </div>
-    <figure data-gsap="fade-up" style="margin: 20px 0 0; border: 1px solid #e2e5ea; border-radius: 10px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(20,23,28,.08);">
-      <div class="sh-strip" style="background: #f7eef0;">
-        <img src="assets/sharif-handoff-signup.webp" alt="The Figma handoff file for the sign-up update: a section per step (choosing an organisation, the add-organisation pop-up, the new organisation's form), each state as its own frame with its rule written underneath, and the organisation row pulled out as a component" width="1988" height="427" style="display: block; width: 100%; height: auto;">
-      </div>
-      <figcaption style="padding: 16px 20px; border-top: 1px solid #eef0f3;"><span style="display: flex; justify-content: space-between; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #97a0ad; margin-bottom: 5px;"><span>handoff file · figma</span><span class="sh-swipe" style="color: #b4bcc7;">scroll →</span></span><span style="font-size: 13px; line-height: 1.5; color: #5a6270;">The sign-up update as engineering received it: one section per step, every state as its own frame with the rule written under it, and the organisation row pulled out as a component.</span></figcaption>
-    </figure>
-  </div>
-</section>
-
-<!-- ============ NEXT PROJECT ============ -->
-<section style="padding: clamp(22px, 3.2vw, 40px) clamp(22px, 3.2vw, 40px) clamp(53px, 7.68vw, 96px);">
-  <a data-gsap="fade-up" href="Trio" style="display: block; border-radius: 14px; background: #14171c; color: #f6f7f9; padding: clamp(31px, 4.48vw, 56px); position: relative; overflow: hidden;" style-hover="background:#1b1f27;">
-    <div style="position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px); background-size: 48px 48px;"></div>
-    <div style="position: relative; display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
-      <div>
-        <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #6f7a8a; margin-bottom: 16px;">// back to the start</div>
-        <div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(28px, 4vw, 44px); letter-spacing: -0.025em; line-height: 1;">Trio</div>
-        <div style="font-size: 16px; color: #a7afba; margin-top: 12px; max-width: 44ch;">Enterprise device management, from a solo MVP to a full platform.</div>
-      </div>
-      <span style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #f6f7f9; border: 1px solid #33383f; padding: 13px 20px; border-radius: 5px;">View case →</span>
-    </div>
-  </a>
-</section>
-
-<!-- ============ FOOTER ============ -->
-<footer style="border-top: 1px solid #e2e5ea; padding: clamp(26px, 3.84vw, 48px) clamp(22px, 3.2vw, 40px) clamp(31px, 4.48vw, 56px);">
-  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: clamp(18px, 2.56vw, 32px);">
-    <div style="max-width: 34ch;">
-      <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
-        <img src="assets/logo-mark.svg" alt="" width="16" height="22" style="display: block; flex: none;">
-        <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 16px;">Farhad Shariatmadari</span>
-      </div>
-      <p style="font-size: 13px; line-height: 1.6; color: #5a6270; margin: 0;">Lead Product &amp; Experience Designer. Based in Tehran; working remotely with international clients.</p>
-    </div>
-    <div style="display: flex; gap: clamp(31px, 4.48vw, 56px); font-family: 'JetBrains Mono', monospace; font-size: 13px;">
-      <div style="display: flex; flex-direction: column; gap: 12px;">
-        <span style="color: #97a0ad; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;">Site</span>
-        <a href="Work" style="color: #3a414d;" style-hover="color:#14171c;">Work</a>
-        <a href="About" style="color: #3a414d;" style-hover="color:#14171c;">About</a>
-        <a href="How-I-Work" style="color: #3a414d;" style-hover="color:#14171c;">How I work</a>
-        <a href="Contact" style="color: #3a414d;" style-hover="color:#14171c;">Contact</a>
-      </div>
-      <div style="display: flex; flex-direction: column; gap: 12px;">
-        <span style="color: #97a0ad; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;">Reach me</span>
-        <a href="mailto:farhadshariatmadari@gmail.com" style="color: #3a414d;" style-hover="color:#14171c;">Email</a>
-        <a href="tel:+989006665599" style="color: #3a414d;" style-hover="color:#14171c;">+98 900 666 55 99</a>
-        <a href="https://www.linkedin.com/in/farhadshariatmadari/" style="color: #3a414d;" style-hover="color:#14171c;">LinkedIn</a>
-      </div>
-    </div>
-  </div>
-  <div style="margin-top: 44px; padding-top: 20px; border-top: 1px solid #eef0f3; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #97a0ad; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
-    <span>© 2026 Farhad Shariatmadari · <bdi lang="fa" style="font-family: system-ui, sans-serif; white-space: nowrap;">فرهاد شریعتمداری</bdi></span>
-    <span>Tehran, Iran · Remote worldwide</span>
-  </div>
-</footer>
-
-</div>
-</x-dc>
+<script src="./studio.js"></script>
+<script src="./glass.js"></script>
+<script src="./case.js"></script>
+<script src="./smooth-scroll.js"></script>
 </body>
 </html>

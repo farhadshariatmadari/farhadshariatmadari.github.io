@@ -5,317 +5,42 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- seo:start -->
 <link rel="canonical" href="https://farhadshariatmadari.github.io/Agrino">
-<title>Agrino — Agriculture Super-App · Farhad Shariatmadari</title>
-<meta name="description" content="Case study: designing an agriculture application — an AI-powered super-app for farmers, backed by Keshavarzi Bank of Iran.">
+<title>Agrino — a farmers’ app you talk to · Farhad Shariatmadari</title>
+<meta name="description" content="Farhad Shariatmadari designed Agrino for Keshavarzi Bank of Iran: farmers check prices, sell a crop or ask an expert in one conversation, without filling in a form.">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Agrino — Agriculture Super-App · Farhad Shariatmadari">
-<meta property="og:description" content="A chat-centric, AI-powered super-app for farmers: market info, weather, experts, and commerce — backed by Keshavarzi Bank.">
+<meta property="og:title" content="Agrino — a farmers’ app you talk to · Farhad Shariatmadari">
+<meta property="og:description" content="Farhad Shariatmadari designed Agrino for Keshavarzi Bank of Iran: farmers check prices, sell a crop or ask an expert in one conversation, without filling in a form.">
 <meta property="og:url" content="https://farhadshariatmadari.github.io/Agrino">
 <meta property="og:site_name" content="Farhad Shariatmadari">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <!-- seo:end -->
-<script src="./support.js"></script>
+<meta name="theme-color" content="#c4e39f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="glass.css">
+<script>document.documentElement.classList.add('js')</script>
 <script src="./status.js"></script>
 </head>
-<body>
-<x-dc>
-<helmet>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="responsive.css">
-<style>
-  *, *::before, *::after { box-sizing: border-box; }
-  body { margin: 0; background: #f6f7f9; color: #14171c; font-family: 'IBM Plex Sans', sans-serif; -webkit-font-smoothing: antialiased; }
-  a { color: #2f5cf0; text-decoration: none; }
-  a:hover { color: #234ad1; }
-  ::selection { background: #2f5cf0; color: #fff; }
-  /* The three hero phones sit in one row only above ~990px. Once they wrap,
-     the lifting middle phone and a sinking outer one end up stacked and drift
-     toward each other. smooth-scroll.js stops parallax itself at 860, so this
-     covers the strip in between. */
-  @media (max-width: 1000px) { .ag-hero-shot { translate: none !important; } }
-</style>
-<script src="./smooth-scroll.js"></script>
-<script src="./text-roll.js"></script>
+<body style="--c:#c4e39f;--i:#17330f;--p:#f0f7e6;--pi:#17330f;--d:#1f4a1b;--hue:#2f6b2a;--capb:#17330f;--capt:#c4e39f;--dc:#c4e39f;--dt:#17330f">
+<a class="skip" href="#main">Skip to content</a>
+<header class="s-head on-light"><nav class="s-nav" aria-label="Main">
+  <a class="s-brand" href="./"><img src="assets/logo-mark.svg" alt="" width="22" height="30"><span>Farhad Shariatmadari</span></a>
+  <div class="s-links"><a href="Work">Work</a><a href="About">About</a><a href="How-I-Work">How I work</a><a class="s-cta" href="Contact">Contact</a></div>
+</nav></header>
+<main id="main">
+<section class="cs" data-nav="light"><div class="wrap"><div class="cs-t"><p class="cs-id"><b>Agrino</b>Lead designer, 2025 to 2026</p><h1>Selling wheat should feel like a text message.</h1><p class="lead">Farmers check prices, sell a crop, ask an expert or reach their bank, all in one app. I designed it for <b class="k">Keshavarzi Bank</b>, which serves Iran’s farmers.</p><p class="cs-fig"><b>2027</b><span>is the planned launch. The foundations are delivered, and my part is done.</span></p></div><div class="cs-pic"><div class="phone" style="--ar:923/2000;left:2%;top:16%"><div class="scr"><img src="assets/agrino-prices.webp" width="923" height="2000" alt="Today’s crop prices, in the chat"></div></div><div class="phone" style="--ar:963/2000;left:52%;top:30%;--n:2"><div class="scr"><img src="assets/agrino-market-bot.webp" width="963" height="2000" alt="The market bot offers four ways to start"></div></div></div></div></section><section class="sum g-w" data-nav="light"><div class="wrap"><div><p class="say" data-in>Some farmers live on their phone. Others hardly use one. <b class="k">The same app has to work for both.</b></p><p class="say" data-in>And when the AI gives advice, it has to come from <b class="k">a document the bank has approved</b>.</p></div><dl><div><dt>My role</dt><dd>Lead Product &amp; Experience Designer, contract</dd></div><div><dt>When</dt><dd>From October 2025, through 2026</dd></div><div><dt>Client</dt><dd>Keshavarzi Bank of Iran</dd></div><div><dt>Status</dt><dd>Design system and main flows delivered. Launch planned for 2027</dd></div></dl></div></section><section class="sec g-d" id="sell" data-nav="dark"><div class="wrap"><div class="sell"><div><h2 data-lines>No form. <span class="cap">One question</span> at a time</h2><p class="lead">The bot asks, and offers the likely answers as buttons. At the end it reads the ad back, so <b class="k">a mistake is caught before it’s posted</b>. Sell something.</p><p class="note">Rebuilt in English for this page. The real one is on the phone, in Persian.</p></div><div class="chat" id="chat"><div class="ch-log" aria-live="polite"></div><div class="ch-c"></div></div><div class="phone" style="--ar:274/560;"><div class="scr pull" tabindex="0" role="region" aria-label="The real conversation, from hello to a posted ad, scrollable"><img src="assets/agrino-ad-flow.webp" width="274" height="2000" alt="The real conversation, from hello to a posted ad" loading="lazy"></div></div></div></div></section><section class="sec g-p" id="prices" data-nav="light"><div class="wrap"><div class="top2"><h2 data-lines>Prices live <span class="cap">in the same chat</span></h2><p class="lead">Ask for today’s prices, then for one crop, then to be told when it moves.</p></div><div class="ph-row" style="--cols:3;--step:34px" data-in="kids"><figure><div class="phone" style="--ar:923/2000;"><div class="scr"><img src="assets/agrino-prices.webp" width="923" height="2000" alt="Prices of five crops today" loading="lazy"></div></div><figcaption><h3>Today</h3><p>Five main crops, and <b class="k">which way each one went</b>.</p></figcaption></figure><figure><div class="phone" style="--ar:923/2000;"><div class="scr"><img src="assets/agrino-wheat-price.webp" width="923" height="2000" alt="The average price of wheat, and its range" loading="lazy"></div></div><figcaption><h3>One crop</h3><p>The country’s average, the range, and <b class="k">how many people are selling</b>.</p></figcaption></figure><figure><div class="phone" style="--ar:923/2000;"><div class="scr"><img src="assets/agrino-price-alert.webp" width="923" height="2000" alt="Choose the price that sends an alert" loading="lazy"></div></div><figcaption><h3>Tell me when</h3><p>Pick a price. <b class="k">The app watches it</b> so the farmer doesn’t have to.</p></figcaption></figure></div></div></section><section class="sec g-w" id="companies" data-nav="light"><div class="wrap"><div class="top2"><h2 data-lines>Big companies get <span class="cap">their own room</span></h2><p class="lead">A farmer picks a company, follows its channel and sends it requests: contracts, supplies, invoices, a specialist’s advice. <b class="k">Each one keeps a status.</b></p></div><div class="ph-row" style="--cols:4;--step:0px" data-in="kids"><figure><div class="phone" style="--ar:750/1500;"><div class="scr"><img src="assets/agrino-business-clan.webp" width="750" height="1620" alt="Companies on Agrino" loading="lazy"></div></div><figcaption><h3>Choose</h3><p>The companies a farmer can work with.</p></figcaption></figure><figure><div class="phone" style="--ar:750/1500;"><div class="scr"><img src="assets/agrino-channel.webp" width="750" height="1576" alt="A company’s channel" loading="lazy"></div></div><figcaption><h3>Follow</h3><p>Its news, with <b class="k">the farmers’ office</b> pinned on top.</p></figcaption></figure><figure><div class="phone" style="--ar:750/1500;"><div class="scr"><img src="assets/agrino-consult-request.webp" width="859" height="2000" alt="Ask the company’s specialist" loading="lazy"></div></div><figcaption><h3>Ask</h3><p>A question for its specialist, with a photo if it helps.</p></figcaption></figure><figure><div class="phone" style="--ar:750/1500;"><div class="scr"><img src="assets/agrino-farmers-office.webp" width="750" height="1796" alt="Requests and where each one stands" loading="lazy"></div></div><figcaption><h3>Track</h3><p>Every request, and <b class="k">where it stands</b>.</p></figcaption></figure></div></div></section><section class="sec g-p" id="home" data-nav="light"><div class="wrap"><div class="split rev"><div class="wide" data-in><div class="win " style=""><div class="bar"><i></i><i></i><i></i><span>Agrino on the web</span></div><div class="view" style="--ar:1100/1000;aspect-ratio:1100/1000;overflow:hidden"><img src="assets/agrino-home-web.webp" width="1100" height="2000" alt="Agrino’s home on the web" loading="lazy"></div></div><div class="phone" style="--ar:460/930;"><div class="scr"><img src="assets/agrino-home.webp" width="460" height="2000" alt="The same home on a phone" loading="lazy"></div></div></div><div><h2 data-lines>One home, <span class="cap">phone or web</span></h2><p class="lead">The bank, the market, advice and companies. Behind it are <b class="k">more than 300 design variables</b>, light and dark from the first day, and rules for writing in plain words.</p></div></div></div></section><section class="ask g-w" data-nav="light"><div class="wrap"><h2 data-lines>Is your product <b class="k">hard to explain?</b></h2><a class="btn btn-ink" href="./#project">Try explaining it to me <i aria-hidden="true">→</i></a></div></section><a class="next" href="Vendora" data-nav="light" style="--nc:#ff8a4c;--ni:#2b1204"><div class="wrap"><div><p class="lead">Next</p><h2>Vendora <i aria-hidden="true">→</i></h2><p class="lead">An online store builder, and two designers to lead.</p></div><div class="win " style=""><div class="bar"><i></i><i></i><i></i><span></span></div><img src="assets/vendora-inventory.webp" width="2000" height="1420" alt="" loading="lazy"></div></div></a>
+<nav class="toc" aria-label="Parts of this case"><a href="#sell">Selling</a><a href="#prices">Prices</a><a href="#companies">Companies</a><a href="#home">Home</a></nav>
+</main>
+<footer class="s-foot"><div class="wrap">
+  <span>© 2027 Farhad Shariatmadari · <bdi lang="fa" style="font-family:system-ui,sans-serif;white-space:nowrap">فرهاد شریعتمداری</bdi> · Tehran, working worldwide</span>
+  <ul><li><a href="Work">Work</a></li><li><a href="About">About</a></li><li><a href="How-I-Work">How I work</a></li><li><a href="Contact">Contact</a></li><li><a href="tel:+989006665599" dir="ltr">+98 900 666 55 99</a></li><li><a href="https://www.linkedin.com/in/farhadshariatmadari/">LinkedIn</a></li></ul>
+</div></footer>
 <script src="./vendor/gsap/gsap.min.js"></script>
 <script src="./vendor/gsap/ScrollTrigger.min.js"></script>
 <script src="./vendor/gsap/SplitText.min.js"></script>
-<script src="./motion.js"></script>
-</helmet>
-
-<div style="max-width: 1240px; margin: 0 auto;">
-
-<!-- ============ NAV ============ -->
-<header style="position: sticky; top: 0; z-index: 50; background: rgba(246,247,249,.85); backdrop-filter: blur(12px); border-bottom: 1px solid #e2e5ea;">
-  <nav class="r-nav" style="display: flex; align-items: center; justify-content: space-between; padding: 18px clamp(22px, 3.2vw, 40px);">
-    <a class="r-brand" href="./" style="display: flex; align-items: center; gap: 11px; color: #14171c;">
-      <img src="assets/logo-mark.svg" alt="" width="19" height="26" style="display: block; flex: none;">
-      <span class="r-brand-txt" style="display: flex; align-items: baseline; gap: 10px;">
-        <span class="r-brand-name" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 17px; letter-spacing: -0.01em;">Farhad Shariatmadari</span>
-        <span class="r-brand-tag" style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #97a0ad;">/ design</span>
-      </span>
-    </a>
-    <div class="r-navlinks" style="display: flex; align-items: center; gap: clamp(18px, 2.56vw, 32px); font-family: 'JetBrains Mono', monospace; font-size: 13px;">
-      <a href="Work" style="color: #3a414d;" style-hover="color:#14171c;">Work</a>
-      <a href="About" style="color: #3a414d;" style-hover="color:#14171c;">About</a>
-      <a href="How-I-Work" style="color: #3a414d;" style-hover="color:#14171c;">How I work</a>
-      <a href="Contact" style="background: #14171c; color: #fff; padding: 9px 16px; border-radius: 4px;" style-hover="background:#2f5cf0; color:#fff;">Contact</a>
-    </div>
-  </nav>
-</header>
-
-<!-- ============ HERO ============ -->
-<section style="padding: clamp(31px, 4.48vw, 56px) clamp(22px, 3.2vw, 40px) clamp(40px, 5.76vw, 72px); background-image: linear-gradient(#eceef2 1px, transparent 1px), linear-gradient(90deg, #eceef2 1px, transparent 1px); background-size: 64px 64px; background-position: -1px -1px;">
-  <a href="Work" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #5a6270; display: inline-block; margin-bottom: 40px;" style-hover="color:#14171c;">← All work</a>
-  <div style="display: flex; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #5a6270; margin-bottom: 24px; flex-wrap: wrap;">
-    <span style="border: 1px solid #d7dbe1; background:#fff; padding: 5px 11px; border-radius: 100px;">AI-first</span>
-    <span style="border: 1px solid #d7dbe1; background:#fff; padding: 5px 11px; border-radius: 100px;">Super-app</span>
-    <span style="border: 1px solid #d7dbe1; background:#fff; padding: 5px 11px; border-radius: 100px;">Agriculture</span>
-  </div>
-  <h1 style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(38px, 5.6vw, 68px); line-height: 0.98; letter-spacing: -0.03em; margin: 0 0 24px; max-width: 18ch; text-wrap: balance;">Agrino</h1>
-  <p style="font-size: clamp(18px, 2vw, 24px); line-height: 1.4; color: #3a414d; max-width: 46ch; margin: 0;">Designing an agriculture application — an AI-powered super-app for farmers, backed by Keshavarzi Bank of Iran.</p>
-  <div style="display: inline-flex; align-items: center; gap: 9px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #5a6270; margin-top: 28px; border: 1px solid #d7dbe1; background: #fff; padding: 7px 13px; border-radius: 100px;"><span style="width:7px;height:7px;border-radius:50%;background:#e0912f;"></span>Foundations shipped · launching 2027</div>
-</section>
-
-<!-- ============ HERO IMAGE ============ -->
-<section style="padding: 0 clamp(22px, 3.2vw, 40px);">
-  <div style="border: 1px solid #e2e5ea; border-radius: 16px; overflow: hidden; background: #ebedf1; background-image: linear-gradient(#e2e5eb 1px, transparent 1px), linear-gradient(90deg, #e2e5eb 1px, transparent 1px); background-size: 40px 40px; background-position: -1px -1px;">
-    <div style="display: flex; gap: 22px; justify-content: center; align-items: flex-start; flex-wrap: wrap; padding: clamp(29px, 4.16vw, 52px) clamp(22px, 3.2vw, 40px);">
-      <!-- data-speed: the middle phone lifts and the outer two sink, as on
-           Behinto. Off once the three wrap (.ag-hero-shot, in <style>).
-           Each wrapper owns position, the figure inside owns appearance and
-           its GSAP fade-up. The two must never share an element. -->
-      <div class="ag-hero-shot" data-speed="0.04" style="width: 272px; max-width: 100%; transform: translateY(14px);">
-      <figure data-gsap="fade-up" style="margin: 0; border-radius: 32px; overflow: hidden; border: 1px solid #dce0e6; box-shadow: 0 24px 60px rgba(20,23,28,.16); background: #fff;">
-        <img src="assets/agrino-prices.webp" alt="Agrino market bot — today's national average prices for five crops, each with its daily change" style="display: block; width: 100%; height: auto;">
-      </figure>
-      </div>
-      <div class="ag-hero-shot" data-speed="-0.06" style="width: 272px; max-width: 100%;">
-      <figure data-gsap="fade-up" style="margin: 0; border-radius: 32px; overflow: hidden; border: 1px solid #dce0e6; box-shadow: 0 28px 70px rgba(20,23,28,.20); background: #fff;">
-        <img src="assets/agrino-wheat-price.webp" alt="Agrino market bot — the national average wheat price, its range and active ads, with follow-up chips" style="display: block; width: 100%; height: auto;">
-      </figure>
-      </div>
-      <div class="ag-hero-shot" data-speed="0.04" style="width: 272px; max-width: 100%; transform: translateY(14px);">
-      <figure data-gsap="fade-up" style="margin: 0; border-radius: 32px; overflow: hidden; border: 1px solid #dce0e6; box-shadow: 0 24px 60px rgba(20,23,28,.16); background: #fff;">
-        <img src="assets/agrino-price-alert.webp" alt="Agrino market bot — setting a wheat price alert for Khorasan at a chosen threshold" style="display: block; width: 100%; height: auto;">
-      </figure>
-      </div>
-    </div>
-    <!-- position: relative keeps this bar painted over the phones' shadows;
-         a translated element paints above any plain sibling that follows. -->
-    <div style="position: relative; border-top: 1px solid #e2e5eb; padding: 14px 24px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #7a8493; background: rgba(255,255,255,.5);">
-      <span>[ agrino · market bot · prices ]</span>
-      <span>persian · rtl</span>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CONTEXT & ROLE ============ -->
-<section style="padding: clamp(44px, 6.4vw, 80px) clamp(22px, 3.2vw, 40px) clamp(22px, 3.2vw, 40px);">
-  <div class="r-side" style="display: grid; grid-template-columns: 200px 1fr; gap: clamp(26px, 3.84vw, 48px);">
-    <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #97a0ad;">// context &amp; role</div>
-    <div>
-      <p style="font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: clamp(20px, 2.4vw, 28px); line-height: 1.4; letter-spacing: -0.015em; margin: 0 0 40px; color: #14171c; max-width: 38ch;">A chat-centric super-app for farmers: market information, weather alerts, access to agriculture experts, and commerce — with AI running through all of it.</p>
-      <p style="font-size: 16px; line-height: 1.7; color: #3a414d; max-width: 62ch; margin: 0;">Consultation chatbots for crop and livestock farmers, AI-powered search for buying and selling products, and custom AI assistants that large agribusinesses can configure for themselves — all answering from documents approved by Keshavarzi Bank.</p>
-      <div data-gsap="fade-up" data-gsap-stagger="70" class="r-strip r-c3" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border: 1px solid #e2e5ea; border-radius: 8px; background: #fff; overflow: hidden; margin-top: 32px;">
-        <div style="padding: 20px 22px; border-right: 1px solid #eef0f3;">
-          <div style="font-family:'JetBrains Mono',monospace; font-size: 11px; color: #97a0ad; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px;">Client</div>
-          <div style="font-size: 14px; line-height: 1.5;">Keshavarzi Bank of Iran (Agricultural Bank)</div>
-        </div>
-        <div style="padding: 20px 22px; border-right: 1px solid #eef0f3;">
-          <div style="font-family:'JetBrains Mono',monospace; font-size: 11px; color: #97a0ad; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px;">Role</div>
-          <div style="font-size: 14px; line-height: 1.5;">Lead Product &amp; Experience Designer (contract)</div>
-        </div>
-        <div style="padding: 20px 22px;">
-          <div style="font-family:'JetBrains Mono',monospace; font-size: 11px; color: #97a0ad; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px;">Period</div>
-          <div style="font-size: 14px; line-height: 1.5;">Oct 2025 – 2026</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PROBLEM ============ -->
-<section style="padding: clamp(31px, 4.48vw, 56px) clamp(22px, 3.2vw, 40px);">
-  <div class="r-side" style="border-top: 1px solid #e2e5ea; padding-top: clamp(26px, 3.84vw, 48px); display: grid; grid-template-columns: 200px 1fr; gap: clamp(26px, 3.84vw, 48px);">
-    <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #97a0ad;">// problem</div>
-    <div>
-      <h2 data-gsap="split-words" style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(24px, 3vw, 36px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 24px; max-width: 28ch;">Powerful AI, for a mixed-skill rural audience.</h2>
-      <p style="font-size: 16px; line-height: 1.7; color: #3a414d; max-width: 62ch; margin: 0;">Agrino has to make AI consultation, commerce, and expert access usable by farmers across a wide range of digital literacy — and every answer has to trace back to sources Keshavarzi Bank has approved. The design challenge is making something genuinely powerful feel plain-spoken and trustworthy.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ APPROACH ============ -->
-<section style="padding: clamp(31px, 4.48vw, 56px) clamp(22px, 3.2vw, 40px);">
-  <div class="r-side" style="border-top: 1px solid #e2e5ea; padding-top: clamp(26px, 3.84vw, 48px); display: grid; grid-template-columns: 200px 1fr; gap: clamp(26px, 3.84vw, 48px);">
-    <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #97a0ad;">// approach</div>
-    <div>
-      <h2 data-gsap="split-words" style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(24px, 3vw, 36px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 32px; max-width: 30ch;">Design straight from the bank's problems.</h2>
-      <div style="display: flex; flex-direction: column; gap: 0; border: 1px solid #e2e5ea; border-radius: 10px; background: #fff; overflow: hidden;">
-        <div data-gsap="fade-up" class="r-num" style="display: grid; grid-template-columns: 60px 1fr; gap: 20px; padding: 26px clamp(16px, 2.24vw, 28px); border-bottom: 1px solid #eef0f3;">
-          <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; color: #cdd3db;">01</span>
-          <div><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size: 17px; margin-bottom: 6px;">End-to-end design from stakeholder sessions</div><p style="font-size: 14px; line-height: 1.6; color: #5a6270; margin: 0;">Ran the work directly off sessions with the bank, translating their problems into customized, optimized flows.</p></div>
-        </div>
-        <div data-gsap="fade-up" class="r-num" style="display: grid; grid-template-columns: 60px 1fr; gap: 20px; padding: 26px clamp(16px, 2.24vw, 28px); border-bottom: 1px solid #eef0f3;">
-          <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; color: #cdd3db;">02</span>
-          <div><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size: 17px; margin-bottom: 6px;">Built the foundations</div><p style="font-size: 14px; line-height: 1.6; color: #5a6270; margin: 0;">A full token system — 300+ variables, light + dark from day one — plus plain-language content rules written for mixed-skill rural users.</p></div>
-        </div>
-        <div data-gsap="fade-up" class="r-num" style="display: grid; grid-template-columns: 60px 1fr; gap: 20px; padding: 26px clamp(16px, 2.24vw, 28px);">
-          <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; color: #cdd3db;">03</span>
-          <div><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size: 17px; margin-bottom: 6px;">Components &amp; flows, in progress</div><p style="font-size: 14px; line-height: 1.6; color: #5a6270; margin: 0;">Building out the component library and the core flows on top of the shipped foundations.</p></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ KEY WORK ============ -->
-<section style="padding: clamp(31px, 4.48vw, 56px) clamp(22px, 3.2vw, 40px);">
-  <div style="border-top: 1px solid #e2e5ea; padding-top: clamp(26px, 3.84vw, 48px);">
-    <div class="r-side" style="display: grid; grid-template-columns: 200px 1fr; gap: clamp(26px, 3.84vw, 48px); margin-bottom: 36px;">
-      <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #97a0ad;">// key work</div>
-      <h2 data-gsap="split-words" style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(24px, 3vw, 36px); line-height: 1.1; letter-spacing: -0.02em; margin: 0; max-width: 26ch;">The home, the market bot, and business channels.</h2>
-    </div>
-
-    <!-- Block A · the home, phone and web -->
-    <div class="r-side" style="display: grid; grid-template-columns: 200px 1fr; gap: clamp(26px, 3.84vw, 48px); margin-bottom: 28px;">
-      <div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #97a0ad;">→ the home</div>
-      <p style="font-size: 16px; line-height: 1.7; color: #3a414d; max-width: 62ch; margin: 0;">Banking, the market, expert advice and businesses sit on one home, with quick access, offers, news and support below. The same home carries over to the web, where a side rail takes the place of the tab bar.</p>
-    </div>
-    <div style="display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap;">
-      <figure style="flex: 0 1 300px; margin: 0; border: 1px solid #e2e5ea; border-radius: 26px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(20,23,28,.10);">
-        <div data-gsap="fade-up" style="height: 560px; overflow-y: auto; background: #f6f7f9;">
-          <img src="assets/agrino-home.webp" alt="Agrino home on the phone — service tiles, quick access, a banner, news and support" style="display: block; width: 100%; height: auto;">
-        </div>
-        <figcaption style="padding: 16px 20px; border-top: 1px solid #eef0f3; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><span style="font-size: 13px; line-height: 1.5; color: #5a6270;">The home on the phone.</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: #b4bcc7; white-space: nowrap;">scroll ↓</span></figcaption>
-      </figure>
-      <figure style="flex: 1 1 420px; margin: 0; border: 1px solid #e2e5ea; border-radius: 16px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(20,23,28,.10);">
-        <div data-gsap="fade-up" style="height: 560px; overflow-y: auto; background: #f6f7f9;">
-          <img src="assets/agrino-home-web.webp" alt="Agrino home on the web — the same sections beside a side navigation rail" style="display: block; width: 100%; height: auto;">
-        </div>
-        <figcaption style="padding: 16px 20px; border-top: 1px solid #eef0f3; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><span style="font-size: 13px; line-height: 1.5; color: #5a6270;">The same home on the web, with a side rail.</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: #b4bcc7; white-space: nowrap;">scroll ↓</span></figcaption>
-      </figure>
-    </div>
-
-    <!-- Block B · selling through the market bot -->
-    <div class="r-side" style="border-top: 1px solid #eef0f3; margin-top: 56px; padding-top: clamp(26px, 3.84vw, 48px); display: grid; grid-template-columns: 200px 1fr; gap: clamp(26px, 3.84vw, 48px); margin-bottom: 28px;">
-      <div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #97a0ad;">→ the market bot</div>
-      <p style="font-size: 16px; line-height: 1.7; color: #3a414d; max-width: 62ch; margin: 0;">Buying and selling run as a conversation. The bot asks one question at a time and offers likely answers as chips, so a farmer can post an ad without filling in a form. It ends on a summary to confirm or correct, and the ad can be managed afterwards. Prices work the same way: today's prices across crops, one crop's average and range, and an alert when it crosses a level, all from the same chat.</p>
-    </div>
-    <div style="display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap;">
-      <figure data-gsap="fade-up" style="flex: 1 1 220px; max-width: 272px; margin: 0; border: 1px solid #e2e5ea; border-radius: 26px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(20,23,28,.10);">
-        <img src="assets/agrino-market-bot.webp" alt="Agrino market bot — a greeting and four starting points: top ads, post an ad, today's prices, a guide" style="display: block; width: 100%; height: auto;">
-        <figcaption style="padding: 16px 20px; border-top: 1px solid #eef0f3;"><span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #97a0ad; display: block; margin-bottom: 5px;">01 · start</span><span style="font-size: 13px; line-height: 1.5; color: #5a6270;">A greeting and four ways in, instead of an empty prompt.</span></figcaption>
-      </figure>
-      <figure data-gsap="fade-up" style="flex: 1 1 220px; max-width: 272px; margin: 0; border: 1px solid #e2e5ea; border-radius: 26px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(20,23,28,.10);">
-        <img src="assets/agrino-sell-wheat.webp" alt="Agrino market bot — a farmer asks to sell wheat and the bot offers wheat types as chips" style="display: block; width: 100%; height: auto;">
-        <figcaption style="padding: 16px 20px; border-top: 1px solid #eef0f3;"><span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #97a0ad; display: block; margin-bottom: 5px;">02 · ask</span><span style="font-size: 13px; line-height: 1.5; color: #5a6270;">Ask in plain words; the bot answers with choices to tap.</span></figcaption>
-      </figure>
-      <figure style="flex: 1 1 220px; max-width: 272px; margin: 0; border: 1px solid #e2e5ea; border-radius: 26px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(20,23,28,.10);">
-        <div data-gsap="fade-up" style="height: 560px; overflow-y: auto; background: #f6f7f9;">
-          <img src="assets/agrino-ad-flow.webp" alt="Agrino market bot — a full conversation posting an ad for laying hens, ending in a confirmed summary" style="display: block; width: 100%; height: auto;">
-        </div>
-        <figcaption style="padding: 16px 20px; border-top: 1px solid #eef0f3;"><span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #97a0ad; display: block; margin-bottom: 5px;">03 · post · scroll ↓</span><span style="font-size: 13px; line-height: 1.5; color: #5a6270;">One conversation, from greeting to a published ad.</span></figcaption>
-      </figure>
-      <figure data-gsap="fade-up" style="flex: 1 1 220px; max-width: 272px; margin: 0; border: 1px solid #e2e5ea; border-radius: 26px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(20,23,28,.10);">
-        <img src="assets/agrino-my-ads.webp" alt="Agrino — my ads, each with its status and the details the bot collected" style="display: block; width: 100%; height: auto;">
-        <figcaption style="padding: 16px 20px; border-top: 1px solid #eef0f3;"><span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #97a0ad; display: block; margin-bottom: 5px;">04 · manage</span><span style="font-size: 13px; line-height: 1.5; color: #5a6270;">Posted ads, with their status and the details the bot collected.</span></figcaption>
-      </figure>
-    </div>
-
-    <!-- Block C · businesses, channels and the farmers' office -->
-    <div class="r-side" style="border-top: 1px solid #eef0f3; margin-top: 56px; padding-top: clamp(26px, 3.84vw, 48px); display: grid; grid-template-columns: 200px 1fr; gap: clamp(26px, 3.84vw, 48px); margin-bottom: 28px;">
-      <div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #97a0ad;">→ businesses</div>
-      <p style="font-size: 16px; line-height: 1.7; color: #3a414d; max-width: 62ch; margin: 0;">Large agribusinesses get a space of their own. A farmer picks a business, follows its channel, and sends requests — contracts, inputs, invoices, a specialist's advice — through its farmers' office, where each one keeps a visible status.</p>
-    </div>
-    <div style="display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap;">
-      <figure data-gsap="fade-up" style="flex: 1 1 220px; max-width: 272px; margin: 0; border: 1px solid #e2e5ea; border-radius: 26px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(20,23,28,.10);">
-        <img src="assets/agrino-business-clan.webp" alt="Agrino — a directory of agribusinesses, shown by logo" style="display: block; width: 100%; height: auto;">
-        <figcaption style="padding: 16px 20px; border-top: 1px solid #eef0f3;"><span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #97a0ad; display: block; margin-bottom: 5px;">01 · choose</span><span style="font-size: 13px; line-height: 1.5; color: #5a6270;">The businesses on Agrino.</span></figcaption>
-      </figure>
-      <figure data-gsap="fade-up" style="flex: 1 1 220px; max-width: 272px; margin: 0; border: 1px solid #e2e5ea; border-radius: 26px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(20,23,28,.10);">
-        <img src="assets/agrino-channel.webp" alt="Agrino — a business channel with its farmers' office pinned above its sub-channels" style="display: block; width: 100%; height: auto;">
-        <figcaption style="padding: 16px 20px; border-top: 1px solid #eef0f3;"><span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #97a0ad; display: block; margin-bottom: 5px;">02 · follow</span><span style="font-size: 13px; line-height: 1.5; color: #5a6270;">A business's channel, with its farmers' office pinned on top.</span></figcaption>
-      </figure>
-      <figure data-gsap="fade-up" style="flex: 1 1 220px; max-width: 272px; margin: 0; border: 1px solid #e2e5ea; border-radius: 26px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(20,23,28,.10);">
-        <img src="assets/agrino-consult-request.webp" alt="Agrino farmers' office — a consultation request form with subject, description, optional photo and visit date, above the latest consultations and their status" style="display: block; width: 100%; height: auto;">
-        <figcaption style="padding: 16px 20px; border-top: 1px solid #eef0f3;"><span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #97a0ad; display: block; margin-bottom: 5px;">03 · request</span><span style="font-size: 13px; line-height: 1.5; color: #5a6270;">A consultation request to the business's specialist, photo optional.</span></figcaption>
-      </figure>
-      <figure data-gsap="fade-up" style="flex: 1 1 220px; max-width: 272px; margin: 0; border: 1px solid #e2e5ea; border-radius: 26px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(20,23,28,.10);">
-        <img src="assets/agrino-farmers-office.webp" alt="Agrino farmers' office — request history grouped by week and month, each with a status" style="display: block; width: 100%; height: auto;">
-        <figcaption style="padding: 16px 20px; border-top: 1px solid #eef0f3;"><span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #97a0ad; display: block; margin-bottom: 5px;">04 · track</span><span style="font-size: 13px; line-height: 1.5; color: #5a6270;">Request history, each with its review status.</span></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<!-- ============ OUTCOMES / STATUS ============ -->
-<section style="padding: clamp(31px, 4.48vw, 56px) clamp(22px, 3.2vw, 40px);">
-  <div class="r-side" style="border-top: 1px solid #e2e5ea; padding-top: clamp(26px, 3.84vw, 48px); display: grid; grid-template-columns: 200px 1fr; gap: clamp(26px, 3.84vw, 48px);">
-    <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #97a0ad;">// status</div>
-    <div>
-      <div style="border: 1px solid #e2e5ea; border-radius: 10px; background: #fff; padding: clamp(22px, 3.2vw, 40px); display: flex; gap: 20px; align-items: flex-start;">
-        <span style="width:11px;height:11px;border-radius:50%;background:#e0912f;margin-top:8px;flex:0 0 auto;"></span>
-        <div>
-          <div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.015em; margin-bottom: 10px;">Foundations shipped, launching 2027</div>
-          <p style="font-size: 15px; line-height: 1.7; color: #3a414d; margin: 0; max-width: 60ch;">The design system and core flows are delivered, and my part in it is done. Launch is planned for 2027. This case study will be revisited with outcomes once Agrino is live.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ NEXT PROJECT ============ -->
-<section style="padding: clamp(22px, 3.2vw, 40px) clamp(22px, 3.2vw, 40px) clamp(53px, 7.68vw, 96px);">
-  <a data-gsap="fade-up" href="Vendora" style="display: block; border-radius: 14px; background: #14171c; color: #f6f7f9; padding: clamp(31px, 4.48vw, 56px); position: relative; overflow: hidden;" style-hover="background:#1b1f27;">
-    <div style="position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px); background-size: 48px 48px;"></div>
-    <div style="position: relative; display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
-      <div>
-        <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #6f7a8a; margin-bottom: 16px;">// next project</div>
-        <div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(28px, 4vw, 44px); letter-spacing: -0.025em; line-height: 1;">Vendora</div>
-        <div style="font-size: 16px; color: #a7afba; margin-top: 12px; max-width: 44ch;">A commerce platform for merchants, with its design system mapped 1:1 to code.</div>
-      </div>
-      <span style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #f6f7f9; border: 1px solid #33383f; padding: 13px 20px; border-radius: 5px;">View case →</span>
-    </div>
-  </a>
-</section>
-
-<!-- ============ FOOTER ============ -->
-<footer style="border-top: 1px solid #e2e5ea; padding: clamp(26px, 3.84vw, 48px) clamp(22px, 3.2vw, 40px) clamp(31px, 4.48vw, 56px);">
-  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: clamp(18px, 2.56vw, 32px);">
-    <div style="max-width: 34ch;">
-      <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
-        <img src="assets/logo-mark.svg" alt="" width="16" height="22" style="display: block; flex: none;">
-        <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 16px;">Farhad Shariatmadari</span>
-      </div>
-      <p style="font-size: 13px; line-height: 1.6; color: #5a6270; margin: 0;">Lead Product &amp; Experience Designer. Based in Tehran; working remotely with international clients.</p>
-    </div>
-    <div style="display: flex; gap: clamp(31px, 4.48vw, 56px); font-family: 'JetBrains Mono', monospace; font-size: 13px;">
-      <div style="display: flex; flex-direction: column; gap: 12px;">
-        <span style="color: #97a0ad; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;">Site</span>
-        <a href="Work" style="color: #3a414d;" style-hover="color:#14171c;">Work</a>
-        <a href="About" style="color: #3a414d;" style-hover="color:#14171c;">About</a>
-        <a href="How-I-Work" style="color: #3a414d;" style-hover="color:#14171c;">How I work</a>
-        <a href="Contact" style="color: #3a414d;" style-hover="color:#14171c;">Contact</a>
-      </div>
-      <div style="display: flex; flex-direction: column; gap: 12px;">
-        <span style="color: #97a0ad; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;">Reach me</span>
-        <a href="mailto:farhadshariatmadari@gmail.com" style="color: #3a414d;" style-hover="color:#14171c;">Email</a>
-        <a href="tel:+989006665599" style="color: #3a414d;" style-hover="color:#14171c;">+98 900 666 55 99</a>
-        <a href="https://www.linkedin.com/in/farhadshariatmadari/" style="color: #3a414d;" style-hover="color:#14171c;">LinkedIn</a>
-      </div>
-    </div>
-  </div>
-  <div style="margin-top: 44px; padding-top: 20px; border-top: 1px solid #eef0f3; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #97a0ad; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
-    <span>© 2026 Farhad Shariatmadari · <bdi lang="fa" style="font-family: system-ui, sans-serif; white-space: nowrap;">فرهاد شریعتمداری</bdi></span>
-    <span>Tehran, Iran · Remote worldwide</span>
-  </div>
-</footer>
-
-</div>
-</x-dc>
+<script src="./studio.js"></script>
+<script src="./glass.js"></script>
+<script src="./case.js"></script>
+<script src="./smooth-scroll.js"></script>
 </body>
 </html>

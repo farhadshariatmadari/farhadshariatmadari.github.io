@@ -73,6 +73,13 @@
     $$('[data-drift]').forEach(function (e) { gsap.fromTo(e, { yPercent: +e.dataset.drift }, { yPercent: -e.dataset.drift, ease: 'none', scrollTrigger: { trigger: e.parentNode, start: 'top bottom', end: 'bottom top', scrub: true } }); });
     addEventListener('load', function () { ScrollTrigger.refresh(); });
   }
+  /* a project's card grows into its page: the card that was pressed takes the hero's name for the trip */
+  addEventListener('pageswap', function (e) {
+    if (!e.viewTransition || !e.activation || !e.activation.entry) return; var to = new URL(e.activation.entry.url).pathname.split('/').pop(), hero = $('.cs'), c = null;
+    $$('a[href="' + to + '"]').forEach(function (a) { var b = a.closest('.pc, .next, .wk'); if (!c && b) { var r = b.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight) c = b; } });
+    if (c && to) { if (hero) hero.style.viewTransitionName = 'none'; c.style.viewTransitionName = 'case'; }
+  });
+  addEventListener('pageshow', function (e) { if (e.persisted) $$('.pc, .next, .wk, .cs').forEach(function (b) { b.style.viewTransitionName = ''; }); });
   var FA = document.documentElement.lang === 'fa';
   function t(en, fa) { return FA ? fa : en; }
   function num(n) { return FA ? String(n).replace(/\d/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'[d]; }) : String(n); }
