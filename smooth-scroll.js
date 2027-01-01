@@ -240,6 +240,7 @@
     if (window.Lenis) {
       lenis = window.lenis = new window.Lenis({
         autoRaf: true,
+        lerp: 0.075, // a longer, softer glide than Lenis's default 0.1
         // Behinto and Medio show tall screenshots in 560px frames that scroll
         // on their own, and Contact has a textarea. Without this the wheel
         // over them would move the page instead. Lenis caches each element's
@@ -251,6 +252,7 @@
         parallax();
       }
     }
+    if (lenis) window.dispatchEvent(new Event('lenis:ready'));
     landOnHash();
   }
 

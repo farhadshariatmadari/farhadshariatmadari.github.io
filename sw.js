@@ -15,7 +15,7 @@
 
    The status pages and what they need are precached at install. Bump
    VERSION after changing any of them, or visitors keep the old copies. */
-var VERSION = 'fs-status-1';
+var VERSION = 'fs-status-2';
 var SHELL = ['/offline', '/500', '/status.css', '/status.js', '/assets/logo-mark.svg', '/assets/favicon.svg'];
 var PROBES = ['https://www.gstatic.com/generate_204', 'https://cloudflare.com/cdn-cgi/trace'];
 

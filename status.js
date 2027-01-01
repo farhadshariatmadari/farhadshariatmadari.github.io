@@ -20,10 +20,10 @@
   window.__fsStatus = true;
 
   var PAGES = ['Work', 'About', 'How-I-Work', 'Contact', 'Trio', 'Behinto', 'Agrino',
-    'Medio', 'Vendora', 'Sharif-AICT', 'DigiKala-Mehr', 'Zeero', 'Safes'];
+    'Medio', 'Vendora', 'Sharif-AICT', 'DigiKala-Mehr', 'Zeero', 'Safes', 'fa', 'Behinto-fa'];
   // words people type for a page that has another name. '' is home.
   var ALIAS = {
-    home: '', index: '', projects: 'Work', portfolio: 'Work', cases: 'Work',
+    home: '', index: '', farsi: 'fa', persian: 'fa', 'fa-behinto': 'Behinto-fa', projects: 'Work', portfolio: 'Work', cases: 'Work',
     'case-studies': 'Work', process: 'How-I-Work', howiwork: 'How-I-Work',
     hire: 'Contact', email: 'Contact', cv: 'About', resume: 'About',
     mehr: 'DigiKala-Mehr', digikala: 'DigiKala-Mehr', sharif: 'Sharif-AICT', aict: 'Sharif-AICT'

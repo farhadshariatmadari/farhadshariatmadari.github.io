@@ -271,6 +271,8 @@ def main() -> int:
             problems.append(f"{page}: missing")
             continue
         original = path.read_text(encoding="utf-8")
+        if "<x-dc" not in original:  # hand-written page, has its own CSS
+            continue
         html = link_stylesheet(original, page, problems)
         html = tag_nav(html, page, problems)
         html = transform_tags(html)

@@ -227,6 +227,9 @@ def plan(tree):
 
 def apply(path, check):
     src = path.read_text()
+    if '<x-dc' not in src:
+        print('%-18s plain HTML, skipped' % path.name)
+        return
     changes = []
 
     if 'motion.js' not in src:

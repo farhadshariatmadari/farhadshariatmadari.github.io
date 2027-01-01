@@ -1,0 +1,60 @@
+/* glass.css — the layer shared by home E and the Behinto case, in both languages. Loads after the page's own CSS.
+   1. Buttons are capsules of thick glass, the same round-ended stroke the logo is built from.
+   2. Words that carry a sentence are marked, so a paragraph can be read at a glance. */
+@property --ra { syntax: '<angle>'; inherits: true; initial-value: 155deg; }
+
+/* the flat blue is gone: the page's accent is the indigo in the middle of the logo */
+:root { --signal: #5138e0; }
+
+/* ---- 1. glass ---- */
+.btn, .s-head .s-cta, .toc { --hi: #8f7dff; --mid: #5138e0; --lo: #2b1a9c; --glow: #cdbfff; --sh: 62 38 190; --tx: #fff; }
+.btn, .s-head .s-cta { position: relative; isolation: isolate; border-radius: 99px; color: var(--tx); transition: translate .35s var(--out), scale .25s var(--out), box-shadow .35s, filter .35s, --ra .5s;
+  background: radial-gradient(74% 62% at var(--mx, 50%) 122%, var(--glow) 0, transparent 100%), radial-gradient(60% 90% at var(--mx, 22%) -30%, var(--hi) 0, transparent 100%), linear-gradient(180deg, var(--mid) 0, var(--mid) 46%, var(--lo) 100%);
+  box-shadow: inset 0 1px 1px rgb(255 255 255 / .55), inset 0 -8px 14px -8px var(--glow), inset 0 10px 16px -12px rgb(255 255 255 / .5), 0 1px 2px rgb(var(--sh) / .45), 0 14px 24px -12px rgb(var(--sh) / .62), 0 30px 40px -28px rgb(var(--sh) / .55); }
+.btn { min-height: 62px; padding: 0 30px; font-size: 19px; }
+.btn:has(> i) { padding-inline-end: 9px; gap: 18px; }
+/* the lit rim: brightest where the light enters, and again where it leaves */
+:is(.btn, .s-head .s-cta, .toc)::after { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; pointer-events: none; background: linear-gradient(var(--ra), rgb(255 255 255 / .95), rgb(255 255 255 / .16) 30%, rgb(255 255 255 / .06) 64%, rgb(255 255 255 / .75)); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
+/* the arrow sits in a bead of its own */
+.btn > i { display: grid; place-items: center; width: 44px; height: 44px; flex: none; border-radius: 50%; line-height: 1; background: radial-gradient(90% 70% at 50% 112%, rgb(255 255 255 / .5), transparent 76%), rgb(255 255 255 / .16); box-shadow: inset 0 1px 1px rgb(255 255 255 / .7), inset 0 0 0 1px rgb(255 255 255 / .16), 0 4px 8px -3px rgb(0 0 0 / .35); transition: translate .45s var(--out), scale .45s var(--out); }
+.btn.btn:hover { color: var(--tx); } .btn:not(.btn-clear):hover { background: radial-gradient(74% 62% at var(--mx, 50%) 122%, var(--glow) 0, transparent 100%), radial-gradient(60% 90% at var(--mx, 22%) -30%, var(--hi) 0, transparent 100%), linear-gradient(180deg, var(--mid) 0, var(--mid) 46%, var(--lo) 100%); }
+.btn:hover { translate: 0 -2px; filter: brightness(1.08) saturate(1.06); box-shadow: inset 0 1px 1px rgb(255 255 255 / .7), inset 0 -10px 16px -8px var(--glow), inset 0 10px 16px -12px rgb(255 255 255 / .6), 0 2px 3px rgb(var(--sh) / .4), 0 22px 30px -14px rgb(var(--sh) / .66), 0 40px 50px -30px rgb(var(--sh) / .6); }
+.btn.btn:hover > i { translate: none; scale: 1.1; } .btn:active, .s-head .s-cta:active { translate: 0 2px; scale: .98; filter: brightness(.96); box-shadow: inset 0 3px 8px rgb(0 0 0 / .35), inset 0 -6px 12px -8px var(--glow), 0 1px 2px rgb(var(--sh) / .5), 0 6px 10px -8px rgb(var(--sh) / .6); }
+.btn[disabled] { filter: saturate(.5); translate: none; }
+/* smoked glass */
+.btn-ink, .s-head.on-light .s-cta { --hi: #566079; --mid: #1f2535; --lo: #0a0d15; --glow: #a89cf0; --sh: 14 18 27; }
+/* clear glass: what is behind it shows through */
+.btn-clear, .s-head:not(.on-light) .s-cta { --tx: var(--ink); background: linear-gradient(180deg, rgb(255 255 255 / .62), rgb(255 255 255 / .26) 55%, rgb(255 255 255 / .58)); -webkit-backdrop-filter: blur(14px) saturate(1.7); backdrop-filter: blur(14px) saturate(1.7); box-shadow: inset 0 1px 1px #fff, inset 0 -8px 12px -9px #fff, 0 0 0 1px rgb(14 18 27 / .13), 0 1px 2px rgb(14 18 27 / .12), 0 14px 22px -14px rgb(14 18 27 / .4); }
+.btn-clear:hover { background: linear-gradient(180deg, rgb(255 255 255 / .9), rgb(255 255 255 / .5) 55%, rgb(255 255 255 / .85)); box-shadow: inset 0 1px 1px #fff, inset 0 -8px 12px -9px #fff, 0 0 0 1px rgb(14 18 27 / .2), 0 2px 3px rgb(14 18 27 / .12), 0 22px 28px -16px rgb(14 18 27 / .46); }
+.s-head:not(.on-light) .s-cta { --tx: #fff; background: linear-gradient(180deg, rgb(255 255 255 / .3), rgb(255 255 255 / .1) 55%, rgb(255 255 255 / .24)); box-shadow: inset 0 1px 1px rgb(255 255 255 / .7), 0 10px 20px -12px rgb(0 0 0 / .5); }
+.s-head .s-cta { min-height: 46px; padding-inline: 20px !important; } .s-head.on-light .s-cta:hover { background: radial-gradient(74% 62% at var(--mx, 50%) 122%, var(--glow) 0, transparent 100%), radial-gradient(60% 90% at var(--mx, 22%) -30%, var(--hi) 0, transparent 100%), linear-gradient(180deg, var(--mid) 0, var(--mid) 46%, var(--lo) 100%); color: #fff; } .s-head .s-cta:hover { color: #fff; translate: 0 -1px; filter: brightness(1.12); }
+.hero-go { gap: 14px 16px; }
+
+/* where am I: smoked glass over the page, and one bead that slides to the part on screen */
+.toc { border-radius: 99px; color: #fff; --focus: #fff; background: linear-gradient(180deg, rgb(40 46 62 / .8), rgb(12 15 24 / .84)); -webkit-backdrop-filter: blur(18px) saturate(1.8); backdrop-filter: blur(18px) saturate(1.8); box-shadow: inset 0 1px 1px rgb(255 255 255 / .35), 0 1px 2px rgb(14 18 27 / .3), 0 18px 30px -14px rgb(14 18 27 / .6); }
+.toc::before { content: ""; position: absolute; z-index: 0; left: 0; top: 6px; bottom: 6px; width: var(--w, 0); translate: var(--x, 0) 0; border-radius: 99px; background: linear-gradient(180deg, #fff, #e6e3f6); box-shadow: inset 0 -4px 8px -4px #b9adf3, inset 0 1px 0 #fff, 0 4px 10px -3px rgb(0 0 0 / .5); transition: translate .6s var(--out), width .6s var(--out); }
+.toc a { position: relative; z-index: 1; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 99px; white-space: nowrap; font: 600 17px/1 var(--display); color: #dfe3ea; transition: color .3s; } .toc a:hover { color: #fff; } .toc a[aria-current] { background: none; color: var(--ink); --focus: #5138e0; } .toc a:focus-visible { outline-offset: -3px; }
+.toc { position: fixed; z-index: 55; top: 14px; right: max(var(--pad), (100vw - 1480px)/2 + var(--pad)); display: flex; padding: 6px; max-width: calc(100vw - 20px); overflow-x: auto; scrollbar-width: none; transition: translate .5s var(--out), opacity .3s, visibility 0s; } .toc::-webkit-scrollbar { display: none; }
+/* one bar at a time: when the header is back, this one steps out, unless the keyboard is in it */
+body:has(.s-head:not(.away)) .toc:focus-within { translate: 0 76px; } body:has(.s-head:not(.away)) .toc.toc:not(:focus-within), .toc.toc.off { translate: 0 -90px; opacity: 0; visibility: hidden; transition-delay: 0s, 0s, .4s; }
+[dir=rtl] .toc { right: auto; left: max(var(--pad), (100vw - 1480px)/2 + var(--pad)); }
+@media (max-width: 760px) { .toc, [dir=rtl] .toc { inset-inline: 10px; top: 10px; } .toc a { padding: 0 13px; font-size: 16px; } .toc::after { display: none; } .btn { min-height: 58px; font-size: 18px; padding: 0 26px; } .btn > i { width: 42px; height: 42px; } .btn:has(> i) { padding-inline-end: 8px; gap: 14px; } }
+@media (max-width: 420px) { .hero-go { gap: 10px; } .hero-go .btn { font-size: 17px; padding-inline: 19px; } .hero-go .btn:has(> i) { padding-inline-end: 8px; gap: 10px; } }
+@media (max-width: 359px) { .s-brand span { display: none; } .s-head .s-cta { padding-inline: 16px !important; } }
+/* the switch: its slider is the same bead */
+.pill { box-shadow: inset 0 1px 3px rgb(20 10 40 / .22), inset 0 -1px 0 rgb(255 255 255 / .3); } .pill::before { box-shadow: inset 0 1px 1px rgb(255 255 255 / .75), inset 0 -6px 10px -6px rgb(205 191 255 / .8), 0 4px 10px -4px rgb(20 10 40 / .5); }
+@media (prefers-reduced-transparency: reduce) { .toc { background: #151a26; } .btn-clear { background: #fff; } }
+
+/* ---- 2. words that carry the sentence ---- */
+.k { font-weight: 600; color: var(--key, currentColor); } html[lang=fa] .k { font-weight: 800; }
+/* one per section: the logo's stroke, drawn behind the word like a marker */
+.cap { display: inline-block; position: relative; isolation: isolate; color: var(--capt, #fff); background: none; white-space: nowrap; line-height: 1; padding: .02em .2em .1em; margin-inline: -.06em; }
+.cap::before { content: ""; position: absolute; z-index: -1; inset: .05em 0 -.07em; border-radius: 99px; background: var(--capb, #5138e0); transform-origin: 0 50%; transition: clip-path .7s .25s var(--inout); } [dir=rtl] .cap::before { transform-origin: 100% 50%; }
+html[lang=fa] .cap { line-height: 1.25; padding: 0 .24em .06em; } html[lang=fa] .cap::before { inset: .04em 0 -.02em; }
+/* a quote: the part worth reading is run over with a marker, as many lines as it takes */
+.ppl blockquote mark, .hl { color: inherit; background: var(--mk, #cbbffb); border-radius: .3em; padding: .02em .22em .06em; margin-inline: -.1em; -webkit-box-decoration-break: clone; box-decoration-break: clone; font-weight: 700; } html[lang=fa] :is(.ppl blockquote mark, .hl) { padding-block: 0 .02em; }
+.ppl-faces button[aria-pressed=true] { box-shadow: 0 0 0 4px #dfe5ff, 0 0 0 7px var(--signal); }
+
+/* two marked phrases sit one above the other here: keep them apart */
+.open h2 { line-height: 1.22; }
+[dir="rtl"] .open h2 { line-height: 1.62; }

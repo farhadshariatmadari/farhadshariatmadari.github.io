@@ -45,6 +45,7 @@ PAGES = [
     "index.html", "Work.html", "About.html", "How-I-Work.html", "Contact.html",
     "Trio.html", "Behinto.html", "Agrino.html", "Medio.html", "Vendora.html",
     "Sharif-AICT.html", "DigiKala-Mehr.html", "Zeero.html", "Safes.html",
+    "fa.html", "Behinto-fa.html",
 ]
 
 START, END = "<!-- seo:start -->", "<!-- seo:end -->"
@@ -71,14 +72,14 @@ PERSON = {
             "alternateName": [NAME_FA, "فرهاد شریعت‌مداری"],
             "url": SITE + "/",
             "image": SITE + "/assets/farhad-sketch.png",
-            "jobTitle": "Lead Product & Experience Designer",
-            "description": "Lead Product & Experience Designer based in Tehran, "
-                           "designing enterprise, healthcare, AI and commerce products "
+            "jobTitle": "Product & Design Lead",
+            "description": "Product & Design Lead based in Tehran, "
+                           "working on enterprise, healthcare, AI and commerce products "
                            "across Iran and the UAE.",
             "email": "mailto:farhadshariatmadari@gmail.com",
             "address": {"@type": "PostalAddress", "addressLocality": "Tehran",
                         "addressCountry": "IR"},
-            "knowsAbout": ["Product design", "UX design", "UI design",
+            "knowsAbout": ["Product management", "Product design", "UX design", "UI design",
                            "Design systems", "طراحی محصول",
                            "طراحی تجربه کاربری", "طراحی رابط کاربری"],
             "sameAs": [
@@ -154,17 +155,22 @@ def process(page):
     if old:
         html = html[:old.start()] + html[old.end():]
 
-    a, b = helmet_span(html)
-    found_new, helmet_rest = collect(html[a:b])
-    html = html[:a] + helmet_rest + html[b:]
+    plain = "<x-dc" not in html  # index and Behinto: hand-written HTML, no helmet
+    if plain:
+        found_new = {k: [] for k, _ in MOVABLE}
+    else:
+        a, b = helmet_span(html)
+        found_new, helmet_rest = collect(html[a:b])
+        html = html[:a] + helmet_rest + html[b:]
 
     # A fresh export wins over the old block, tag type by tag type.
     found = {k: (found_new[k] or found_old[k]) for k, _ in MOVABLE}
     block, url = build_block(found, page)
 
-    anchor = '<script src="./support.js"></script>'
+    anchor = ('<meta name="theme-color"' if plain
+              else '<script src="./support.js"></script>')
     if anchor not in html:
-        raise SystemExit(f"{page}: support.js tag not found in <head>")
+        raise SystemExit(f"{page}: anchor tag not found in <head>")
     html = html.replace(anchor, block + anchor, 1)
 
     html = re.sub(r"<html>", '<html lang="en">', html, count=1)
