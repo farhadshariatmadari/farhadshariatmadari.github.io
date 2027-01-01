@@ -9,7 +9,7 @@
   var NAME = ['', T('Path', 'مسیر'), T('Platform', 'پلتفرم'), T('Team', 'تیم'), T('Product', 'محصول')];
   var LINE = { 1: [2, 1, 0], 2: [2, 3, 4], 3: [5, 6, 7] }; // each stroke: root, middle, end
   $$('.ch-f').forEach(function (svg) {
-    var n = +svg.dataset.n, box = svg.parentNode, sec = svg.closest('.ch'), cards = $('.cards', sec), tag = $('.fx-tag', box), id = 'fm' + uid++;
+    var n = +svg.dataset.n, names = svg.dataset.names ? [''].concat(svg.dataset.names.split('|')) : NAME, box = svg.parentNode, sec = svg.closest('.ch'), cards = $('.cards', sec), tag = $('.fx-tag', box), id = 'fm' + uid++;
     function st(c, dx, dy, w, more) { return '<path class="l" data-w="' + w + '" ' + (dx || dy ? 'transform="translate(' + dx + ' ' + dy + ')" ' : '') + 'pathLength="100" style="stroke:' + c + '" ' + (more || '') + '/>'; }
     function tube(c, k) { return '<g class="q q' + k + '" data-k="' + (k === 4 ? 3 : k) + '">' + st(c, 0, 0, 27) + '<g filter="url(#' + id + 's)">' + st('rgba(20,8,90,.34)', 2.6, 3.4, 19.5) + st(c, -.6, -1, 18) + st('rgba(255,255,255,.34)', -4.4, -5, 7.5) + st('rgba(232,222,255,.4)', 7, 7.6, 2.6) + '</g><g filter="url(#' + id + 'h)">' + st('rgba(255,255,255,.9)', -6.6, -7.4, 1.7) + '</g>' + '</g>'; }
     svg.innerHTML = '<defs><filter id="' + id + 's" x="-100" y="-100" width="280" height="300" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="1.5"/></filter><filter id="' + id + 'd" x="-100" y="-100" width="280" height="300" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="4.5"/></filter>' +
@@ -46,7 +46,7 @@
     function down(e) {
       if (e.button || sec.classList.contains('armed')) return; var p = at(e), i = hit(p, e.pointerType === 'mouse' ? 0 : 5); if (i < 0) return;
       e.preventDefault(); held = i; near = null; grab = [p[0] - P[i][0], p[1] - P[i][1]]; aim = [P[i][0], P[i][1]]; try { svg.setPointerCapture(e.pointerId); } catch (x) {}
-      tag.textContent = NAME[part(i, p)]; box.classList.add('held'); document.documentElement.classList.add('pulled'); move(e);
+      tag.textContent = names[part(i, p)]; box.classList.add('held'); document.documentElement.classList.add('pulled'); move(e);
     }
     function up() { if (held < 0) return; held = -1; aim = null; box.classList.remove('held'); wake(); }
     svg.addEventListener('pointerdown', down); svg.addEventListener('pointermove', function (e) {
